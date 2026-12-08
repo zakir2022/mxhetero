@@ -1,0 +1,15 @@
+{
+  "code": "atk",
+  "task": "relax",
+  "dispersion": "D3BJ",
+  "dipole": false,
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "charge": 0,
+  "n_atoms": 2,
+  "formula": "H2",
+  "info": {}
+}

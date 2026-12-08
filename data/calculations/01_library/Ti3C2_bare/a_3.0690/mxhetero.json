@@ -1,0 +1,31 @@
+{
+  "code": "vasp",
+  "task": "relax",
+  "dispersion": "D3BJ",
+  "dipole": true,
+  "kpts": [
+    14,
+    14,
+    1
+  ],
+  "charge": 0,
+  "n_atoms": 5,
+  "formula": "C2Ti3",
+  "info": {
+    "mxene": "Ti3C2",
+    "mxene_a": 3.069,
+    "mxene_site": "fcc",
+    "mx_bare_sites": [
+      [
+        1.5344999999999998,
+        0.8859439880714806,
+        -1
+      ],
+      [
+        1.5344999999999998,
+        0.8859439880714806,
+        1
+      ]
+    ]
+  }
+}

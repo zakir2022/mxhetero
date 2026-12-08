@@ -1,0 +1,15 @@
+{
+  "code": "atk",
+  "task": "relax",
+  "dispersion": "D3BJ",
+  "dipole": true,
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "charge": 0,
+  "n_atoms": 106,
+  "formula": "C60H37CoN8",
+  "info": {}
+}

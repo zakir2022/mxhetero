@@ -1,0 +1,59 @@
+{
+  "code": "vasp",
+  "task": "relax",
+  "dispersion": "D3BJ",
+  "dipole": true,
+  "kpts": [
+    3,
+    3,
+    1
+  ],
+  "charge": 0,
+  "n_atoms": 38,
+  "formula": "C38",
+  "info": {
+    "mxene": "Ti3C2",
+    "mxene_a": 3.08,
+    "mxene_site": "fcc",
+    "mx_bare_sites": [],
+    "match": {
+      "angle_deg": 50.5,
+      "bottom_matrix": [
+        [
+          4,
+          2
+        ],
+        [
+          -2,
+          2
+        ]
+      ],
+      "top_matrix": [
+        [
+          3,
+          -2
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "n_bottom_cells": 12,
+      "n_top_cells": 19,
+      "a": 10.7086,
+      "b": 10.7086,
+      "gamma_deg": 120.0,
+      "area_A2": 99.31,
+      "n_atoms": 146,
+      "max_strain_top_pct": 0.416,
+      "max_strain_bottom_pct": 0.368,
+      "areal_strain_top_pct": -0.832,
+      "areal_strain_bottom_pct": 0.735
+    },
+    "interlayer_distance": 3.2,
+    "registry_shift": [
+      0.0,
+      0.0
+    ]
+  }
+}

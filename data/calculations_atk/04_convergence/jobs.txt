@@ -1,0 +1,12 @@
+graphene_89atoms_strain1.04/interface
+graphene_89atoms_strain1.04/mxene
+graphene_89atoms_strain1.04/framework
+graphene_189atoms_strain0.53/interface
+graphene_189atoms_strain0.53/mxene
+graphene_189atoms_strain0.53/framework
+graphene_209atoms_strain0.53/interface
+graphene_209atoms_strain0.53/mxene
+graphene_209atoms_strain0.53/framework
+graphene_282atoms_strain0.44/interface
+graphene_282atoms_strain0.44/mxene
+graphene_282atoms_strain0.44/framework

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use MXHetero in your research, please cite it as below."
+type: software
+title: "MXHetero: framework-on-MXene heterostructures for DFT"
+abstract: >-
+  MXHetero builds framework-on-MXene heterostructures for density functional theory:
+  MXene slabs with mixed terminations, coincidence-lattice matching with a
+  stiffness-weighted strain split, registry scans with machine-learned potentials and
+  committee disagreement flags, VASP, Quantum ESPRESSO, CP2K and QuantumATK inputs
+  with dispersion and dipole corrections, analysis and server job bundles.
+version: 0.1.0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/zakir2022/mxhetero"
+keywords:
+  - MXene
+  - covalent organic framework
+  - heterostructure
+  - density functional theory
+  - electrocatalysis
+  - machine-learned interatomic potentials
+authors:
+  - family-names: Ullah
+    given-names: Zakir
+    orcid: "https://orcid.org/0000-0001-8647-1986"
+    affiliation: "Department of Materials Science and Engineering, Chungnam National University"
+    email: azazay1@gmail.com

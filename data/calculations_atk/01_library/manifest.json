@@ -1,0 +1,347 @@
+{
+  "title": "library",
+  "jobs": [
+    {
+      "name": "Ti3C2_O/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C2O2Ti3",
+        "n_atoms": 7
+      }
+    },
+    {
+      "name": "Ti3C2_OH/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C2H2O2Ti3",
+        "n_atoms": 9
+      }
+    },
+    {
+      "name": "Ti3C2_F/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C2F2Ti3",
+        "n_atoms": 7
+      }
+    },
+    {
+      "name": "Ti3C2_bare/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C2Ti3",
+        "n_atoms": 5
+      }
+    },
+    {
+      "name": "Ti2C_O/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CO2Ti2",
+        "n_atoms": 5
+      }
+    },
+    {
+      "name": "Ti2C_OH/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CH2O2Ti2",
+        "n_atoms": 7
+      }
+    },
+    {
+      "name": "Ti2C_F/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CF2Ti2",
+        "n_atoms": 5
+      }
+    },
+    {
+      "name": "Ti2C_bare/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CTi2",
+        "n_atoms": 3
+      }
+    },
+    {
+      "name": "V2C_O/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CO2V2",
+        "n_atoms": 5
+      }
+    },
+    {
+      "name": "V2C_OH/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CH2O2V2",
+        "n_atoms": 7
+      }
+    },
+    {
+      "name": "V2C_F/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CF2V2",
+        "n_atoms": 5
+      }
+    },
+    {
+      "name": "V2C_bare/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CV2",
+        "n_atoms": 3
+      }
+    },
+    {
+      "name": "Nb2C_O/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CNb2O2",
+        "n_atoms": 5
+      }
+    },
+    {
+      "name": "Nb2C_OH/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CH2Nb2O2",
+        "n_atoms": 7
+      }
+    },
+    {
+      "name": "Nb2C_F/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CF2Nb2",
+        "n_atoms": 5
+      }
+    },
+    {
+      "name": "Nb2C_bare/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CNb2",
+        "n_atoms": 3
+      }
+    },
+    {
+      "name": "Mo2C_O/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CMo2O2",
+        "n_atoms": 5
+      }
+    },
+    {
+      "name": "Mo2C_OH/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CH2Mo2O2",
+        "n_atoms": 7
+      }
+    },
+    {
+      "name": "Mo2C_F/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CF2Mo2",
+        "n_atoms": 5
+      }
+    },
+    {
+      "name": "Mo2C_bare/cellrelax",
+      "code": "atk",
+      "kind": "cellrelax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CMo2",
+        "n_atoms": 3
+      }
+    }
+  ],
+  "groups": {
+    "Ti3C2_O": {
+      "kind": "cellrelax",
+      "job": "Ti3C2_O/cellrelax",
+      "mxene": "Ti3C2",
+      "termination": "O"
+    },
+    "Ti3C2_OH": {
+      "kind": "cellrelax",
+      "job": "Ti3C2_OH/cellrelax",
+      "mxene": "Ti3C2",
+      "termination": "OH"
+    },
+    "Ti3C2_F": {
+      "kind": "cellrelax",
+      "job": "Ti3C2_F/cellrelax",
+      "mxene": "Ti3C2",
+      "termination": "F"
+    },
+    "Ti3C2_bare": {
+      "kind": "cellrelax",
+      "job": "Ti3C2_bare/cellrelax",
+      "mxene": "Ti3C2",
+      "termination": "bare"
+    },
+    "Ti2C_O": {
+      "kind": "cellrelax",
+      "job": "Ti2C_O/cellrelax",
+      "mxene": "Ti2C",
+      "termination": "O"
+    },
+    "Ti2C_OH": {
+      "kind": "cellrelax",
+      "job": "Ti2C_OH/cellrelax",
+      "mxene": "Ti2C",
+      "termination": "OH"
+    },
+    "Ti2C_F": {
+      "kind": "cellrelax",
+      "job": "Ti2C_F/cellrelax",
+      "mxene": "Ti2C",
+      "termination": "F"
+    },
+    "Ti2C_bare": {
+      "kind": "cellrelax",
+      "job": "Ti2C_bare/cellrelax",
+      "mxene": "Ti2C",
+      "termination": "bare"
+    },
+    "V2C_O": {
+      "kind": "cellrelax",
+      "job": "V2C_O/cellrelax",
+      "mxene": "V2C",
+      "termination": "O"
+    },
+    "V2C_OH": {
+      "kind": "cellrelax",
+      "job": "V2C_OH/cellrelax",
+      "mxene": "V2C",
+      "termination": "OH"
+    },
+    "V2C_F": {
+      "kind": "cellrelax",
+      "job": "V2C_F/cellrelax",
+      "mxene": "V2C",
+      "termination": "F"
+    },
+    "V2C_bare": {
+      "kind": "cellrelax",
+      "job": "V2C_bare/cellrelax",
+      "mxene": "V2C",
+      "termination": "bare"
+    },
+    "Nb2C_O": {
+      "kind": "cellrelax",
+      "job": "Nb2C_O/cellrelax",
+      "mxene": "Nb2C",
+      "termination": "O"
+    },
+    "Nb2C_OH": {
+      "kind": "cellrelax",
+      "job": "Nb2C_OH/cellrelax",
+      "mxene": "Nb2C",
+      "termination": "OH"
+    },
+    "Nb2C_F": {
+      "kind": "cellrelax",
+      "job": "Nb2C_F/cellrelax",
+      "mxene": "Nb2C",
+      "termination": "F"
+    },
+    "Nb2C_bare": {
+      "kind": "cellrelax",
+      "job": "Nb2C_bare/cellrelax",
+      "mxene": "Nb2C",
+      "termination": "bare"
+    },
+    "Mo2C_O": {
+      "kind": "cellrelax",
+      "job": "Mo2C_O/cellrelax",
+      "mxene": "Mo2C",
+      "termination": "O"
+    },
+    "Mo2C_OH": {
+      "kind": "cellrelax",
+      "job": "Mo2C_OH/cellrelax",
+      "mxene": "Mo2C",
+      "termination": "OH"
+    },
+    "Mo2C_F": {
+      "kind": "cellrelax",
+      "job": "Mo2C_F/cellrelax",
+      "mxene": "Mo2C",
+      "termination": "F"
+    },
+    "Mo2C_bare": {
+      "kind": "cellrelax",
+      "job": "Mo2C_bare/cellrelax",
+      "mxene": "Mo2C",
+      "termination": "bare"
+    }
+  }
+}

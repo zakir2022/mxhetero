@@ -1,0 +1,26 @@
+# Edit for your cluster, then run ./configure.sh
+[server]
+scheduler = "slurm"
+partition = "normal"
+account = ""
+nodes = 1
+ntasks_per_node = 32
+walltime = "48:00:00"
+modules = []
+vasp_cmd = "mpirun vasp_std"
+vasp_gamma_cmd = "mpirun vasp_gam"
+qe_cmd = "mpirun pw.x -nk 1"
+cp2k_cmd = "mpirun cp2k.psmp"
+atk_cmd = "mpiexec -n \"${SLURM_NTASKS:-${NCPUS:-1}}\" atkpython"
+bader_cmd = "bader"
+chgsum_cmd = "chgsum.pl"
+
+[server.pp_variant]
+Ti = "Ti_sv"
+V = "V_sv"
+Nb = "Nb_sv"
+Mo = "Mo_sv"
+Co = "Co"
+Fe = "Fe"
+Ni = "Ni"
+Cu = "Cu"

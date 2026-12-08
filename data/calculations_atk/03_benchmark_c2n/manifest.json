@@ -1,0 +1,451 @@
+{
+  "title": "benchmark-c2n",
+  "jobs": [
+    {
+      "name": "c2n_on_Ti3C2O/interface",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C26N6O14Ti21",
+        "n_atoms": 67
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2O/mxene",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C14O14Ti21",
+        "n_atoms": 49
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2O/framework",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C12N6",
+        "n_atoms": 18
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2O_scf/interface",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C26N6O14Ti21",
+        "n_atoms": 67
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2O_scf/mxene",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C14O14Ti21",
+        "n_atoms": 49
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2O_scf/framework",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C12N6",
+        "n_atoms": 18
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2OH/interface",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C26H14N6O14Ti21",
+        "n_atoms": 81
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2OH/mxene",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C14H14O14Ti21",
+        "n_atoms": 63
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2OH/framework",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C12N6",
+        "n_atoms": 18
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2OH_scf/interface",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C26H14N6O14Ti21",
+        "n_atoms": 81
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2OH_scf/mxene",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C14H14O14Ti21",
+        "n_atoms": 63
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2OH_scf/framework",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C12N6",
+        "n_atoms": 18
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2F/interface",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C26F14N6Ti21",
+        "n_atoms": 67
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2F/mxene",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C14F14Ti21",
+        "n_atoms": 49
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2F/framework",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C12N6",
+        "n_atoms": 18
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2F_scf/interface",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C26F14N6Ti21",
+        "n_atoms": 67
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2F_scf/mxene",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C14F14Ti21",
+        "n_atoms": 49
+      }
+    },
+    {
+      "name": "c2n_on_Ti3C2F_scf/framework",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C12N6",
+        "n_atoms": 18
+      }
+    }
+  ],
+  "groups": {
+    "c2n_on_Ti3C2O": {
+      "kind": "interface",
+      "interface": "c2n_on_Ti3C2O/interface",
+      "mxene": "c2n_on_Ti3C2O/mxene",
+      "framework": "c2n_on_Ti3C2O/framework",
+      "area": 56.675849762443235,
+      "match": {
+        "angle_deg": 9.5,
+        "bottom_matrix": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "top_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "n_bottom_cells": 7,
+        "n_top_cells": 1,
+        "a": 8.0897,
+        "b": 8.0897,
+        "gamma_deg": 60.0,
+        "area_A2": 56.676,
+        "n_atoms": 67,
+        "max_strain_top_pct": 2.843,
+        "max_strain_bottom_pct": 0.916,
+        "areal_strain_top_pct": -5.686,
+        "areal_strain_bottom_pct": 1.832
+      }
+    },
+    "c2n_on_Ti3C2O_scf": {
+      "kind": "interface",
+      "interface": "c2n_on_Ti3C2O_scf/interface",
+      "mxene": "c2n_on_Ti3C2O_scf/mxene",
+      "framework": "c2n_on_Ti3C2O_scf/framework",
+      "area": 56.675849762443235,
+      "match": {
+        "angle_deg": 9.5,
+        "bottom_matrix": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "top_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "n_bottom_cells": 7,
+        "n_top_cells": 1,
+        "a": 8.0897,
+        "b": 8.0897,
+        "gamma_deg": 60.0,
+        "area_A2": 56.676,
+        "n_atoms": 67,
+        "max_strain_top_pct": 2.843,
+        "max_strain_bottom_pct": 0.916,
+        "areal_strain_top_pct": -5.686,
+        "areal_strain_bottom_pct": 1.832
+      }
+    },
+    "c2n_on_Ti3C2OH": {
+      "kind": "interface",
+      "interface": "c2n_on_Ti3C2OH/interface",
+      "mxene": "c2n_on_Ti3C2OH/mxene",
+      "framework": "c2n_on_Ti3C2OH/framework",
+      "area": 57.95551654873206,
+      "match": {
+        "angle_deg": 9.5,
+        "bottom_matrix": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "top_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "n_bottom_cells": 7,
+        "n_top_cells": 1,
+        "a": 8.1805,
+        "b": 8.1805,
+        "gamma_deg": 60.0,
+        "area_A2": 57.956,
+        "n_atoms": 81,
+        "max_strain_top_pct": 1.778,
+        "max_strain_bottom_pct": 0.389,
+        "areal_strain_top_pct": -3.556,
+        "areal_strain_bottom_pct": 0.778
+      }
+    },
+    "c2n_on_Ti3C2OH_scf": {
+      "kind": "interface",
+      "interface": "c2n_on_Ti3C2OH_scf/interface",
+      "mxene": "c2n_on_Ti3C2OH_scf/mxene",
+      "framework": "c2n_on_Ti3C2OH_scf/framework",
+      "area": 57.95551654873206,
+      "match": {
+        "angle_deg": 9.5,
+        "bottom_matrix": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "top_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "n_bottom_cells": 7,
+        "n_top_cells": 1,
+        "a": 8.1805,
+        "b": 8.1805,
+        "gamma_deg": 60.0,
+        "area_A2": 57.956,
+        "n_atoms": 81,
+        "max_strain_top_pct": 1.778,
+        "max_strain_bottom_pct": 0.389,
+        "areal_strain_top_pct": -3.556,
+        "areal_strain_bottom_pct": 0.778
+      }
+    },
+    "c2n_on_Ti3C2F": {
+      "kind": "interface",
+      "interface": "c2n_on_Ti3C2F/interface",
+      "mxene": "c2n_on_Ti3C2F/mxene",
+      "framework": "c2n_on_Ti3C2F/framework",
+      "area": 57.69843706097899,
+      "match": {
+        "angle_deg": 9.5,
+        "bottom_matrix": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "top_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "n_bottom_cells": 7,
+        "n_top_cells": 1,
+        "a": 8.1624,
+        "b": 8.1624,
+        "gamma_deg": 60.0,
+        "area_A2": 57.698,
+        "n_atoms": 67,
+        "max_strain_top_pct": 1.992,
+        "max_strain_bottom_pct": 0.493,
+        "areal_strain_top_pct": -3.984,
+        "areal_strain_bottom_pct": 0.985
+      }
+    },
+    "c2n_on_Ti3C2F_scf": {
+      "kind": "interface",
+      "interface": "c2n_on_Ti3C2F_scf/interface",
+      "mxene": "c2n_on_Ti3C2F_scf/mxene",
+      "framework": "c2n_on_Ti3C2F_scf/framework",
+      "area": 57.69843706097899,
+      "match": {
+        "angle_deg": 9.5,
+        "bottom_matrix": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "top_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "n_bottom_cells": 7,
+        "n_top_cells": 1,
+        "a": 8.1624,
+        "b": 8.1624,
+        "gamma_deg": 60.0,
+        "area_A2": 57.698,
+        "n_atoms": 67,
+        "max_strain_top_pct": 1.992,
+        "max_strain_bottom_pct": 0.493,
+        "areal_strain_top_pct": -3.984,
+        "areal_strain_bottom_pct": 0.985
+      }
+    }
+  }
+}

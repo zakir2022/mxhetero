@@ -1,0 +1,28 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+docs/_build/
+.ipynb_checkpoints/
+*.traj
+
+# large DFT outputs: archive these on Zenodo, not in git
+WAVECAR
+CHGCAR
+CHGCAR_sum
+AECCAR*
+LOCPOT
+CHG
+PROCAR
+*.cube
+POTCAR
+DONE
+FAILED
+SUBMITTED
+job.*.out
+
+# QuantumATK outputs (atk_result.json and atk.log stay)
+atk.hdf5
+atk_trajectory.hdf5

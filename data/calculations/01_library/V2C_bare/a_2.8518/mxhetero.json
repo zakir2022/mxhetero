@@ -1,0 +1,31 @@
+{
+  "code": "vasp",
+  "task": "relax",
+  "dispersion": "D3BJ",
+  "dipole": true,
+  "kpts": [
+    15,
+    15,
+    1
+  ],
+  "charge": 0,
+  "n_atoms": 3,
+  "formula": "CV2",
+  "info": {
+    "mxene": "V2C",
+    "mxene_a": 2.8518,
+    "mxene_site": "fcc",
+    "mx_bare_sites": [
+      [
+        1.4258999999999997,
+        0.8232437488374873,
+        -1
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "code": "atk",
+  "task": "relax",
+  "dispersion": "D3BJ",
+  "dipole": true,
+  "kpts": [
+    1,
+    1,
+    1
+  ],
+  "charge": 0,
+  "n_atoms": 774,
+  "formula": "C172H172O172Ti258",
+  "info": {
+    "mxene": "Ti3C2",
+    "mxene_a": 3.08,
+    "mxene_site": "fcc",
+    "mx_bare_sites": [],
+    "match": {
+      "angle_deg": 27.0,
+      "bottom_matrix": [
+        [
+          1,
+          9
+        ],
+        [
+          -10,
+          -4
+        ]
+      ],
+      "top_matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "n_bottom_cells": 86,
+      "n_top_cells": 1,
+      "a": 26.2612,
+      "b": 26.7367,
+      "gamma_deg": 89.306,
+      "area_A2": 702.085,
+      "n_atoms": 879,
+      "max_strain_top_pct": 3.723,
+      "max_strain_bottom_pct": 0.441,
+      "areal_strain_top_pct": 5.144,
+      "areal_strain_bottom_pct": -0.629
+    },
+    "interlayer_distance": 3.2,
+    "registry_shift": [
+      0.0,
+      0.0
+    ]
+  }
+}

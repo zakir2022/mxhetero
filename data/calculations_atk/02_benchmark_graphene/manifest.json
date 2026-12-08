@@ -1,0 +1,451 @@
+{
+  "title": "benchmark-graphene",
+  "jobs": [
+    {
+      "name": "graphene_on_Ti3C2O/interface",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C64O26Ti39",
+        "n_atoms": 129
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2O/mxene",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C26O26Ti39",
+        "n_atoms": 91
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2O/framework",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C38",
+        "n_atoms": 38
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2O_scf/interface",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C64O26Ti39",
+        "n_atoms": 129
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2O_scf/mxene",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C26O26Ti39",
+        "n_atoms": 91
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2O_scf/framework",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C38",
+        "n_atoms": 38
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2OH/interface",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C62H24O24Ti36",
+        "n_atoms": 146
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2OH/mxene",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C24H24O24Ti36",
+        "n_atoms": 108
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2OH/framework",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C38",
+        "n_atoms": 38
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2OH_scf/interface",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C62H24O24Ti36",
+        "n_atoms": 146
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2OH_scf/mxene",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C24H24O24Ti36",
+        "n_atoms": 108
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2OH_scf/framework",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C38",
+        "n_atoms": 38
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2F/interface",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C62F24Ti36",
+        "n_atoms": 122
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2F/mxene",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C24F24Ti36",
+        "n_atoms": 84
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2F/framework",
+      "code": "atk",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C38",
+        "n_atoms": 38
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2F_scf/interface",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C62F24Ti36",
+        "n_atoms": 122
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2F_scf/mxene",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C24F24Ti36",
+        "n_atoms": 84
+      }
+    },
+    {
+      "name": "graphene_on_Ti3C2F_scf/framework",
+      "code": "atk",
+      "kind": "scf",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "C38",
+        "n_atoms": 38
+      }
+    }
+  ],
+  "groups": {
+    "graphene_on_Ti3C2O": {
+      "kind": "interface",
+      "interface": "graphene_on_Ti3C2O/interface",
+      "mxene": "graphene_on_Ti3C2O/mxene",
+      "framework": "graphene_on_Ti3C2O/framework",
+      "area": 101.66615290358966,
+      "match": {
+        "angle_deg": 40.0,
+        "bottom_matrix": [
+          [
+            -3,
+            -4
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "top_matrix": [
+          [
+            -5,
+            -3
+          ],
+          [
+            3,
+            -2
+          ]
+        ],
+        "n_bottom_cells": 13,
+        "n_top_cells": 19,
+        "a": 10.8348,
+        "b": 10.8348,
+        "gamma_deg": 120.0,
+        "area_A2": 101.666,
+        "n_atoms": 129,
+        "max_strain_top_pct": 0.76,
+        "max_strain_bottom_pct": 0.82,
+        "areal_strain_top_pct": 1.521,
+        "areal_strain_bottom_pct": -1.64
+      }
+    },
+    "graphene_on_Ti3C2O_scf": {
+      "kind": "interface",
+      "interface": "graphene_on_Ti3C2O_scf/interface",
+      "mxene": "graphene_on_Ti3C2O_scf/mxene",
+      "framework": "graphene_on_Ti3C2O_scf/framework",
+      "area": 101.66615290358966,
+      "match": {
+        "angle_deg": 40.0,
+        "bottom_matrix": [
+          [
+            -3,
+            -4
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "top_matrix": [
+          [
+            -5,
+            -3
+          ],
+          [
+            3,
+            -2
+          ]
+        ],
+        "n_bottom_cells": 13,
+        "n_top_cells": 19,
+        "a": 10.8348,
+        "b": 10.8348,
+        "gamma_deg": 120.0,
+        "area_A2": 101.666,
+        "n_atoms": 129,
+        "max_strain_top_pct": 0.76,
+        "max_strain_bottom_pct": 0.82,
+        "areal_strain_top_pct": 1.521,
+        "areal_strain_bottom_pct": -1.64
+      }
+    },
+    "graphene_on_Ti3C2OH": {
+      "kind": "interface",
+      "interface": "graphene_on_Ti3C2OH/interface",
+      "mxene": "graphene_on_Ti3C2OH/mxene",
+      "framework": "graphene_on_Ti3C2OH/framework",
+      "area": 99.31041266124355,
+      "match": {
+        "angle_deg": 50.5,
+        "bottom_matrix": [
+          [
+            4,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ],
+        "top_matrix": [
+          [
+            3,
+            -2
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "n_bottom_cells": 12,
+        "n_top_cells": 19,
+        "a": 10.7086,
+        "b": 10.7086,
+        "gamma_deg": 120.0,
+        "area_A2": 99.31,
+        "n_atoms": 146,
+        "max_strain_top_pct": 0.416,
+        "max_strain_bottom_pct": 0.368,
+        "areal_strain_top_pct": -0.832,
+        "areal_strain_bottom_pct": 0.735
+      }
+    },
+    "graphene_on_Ti3C2OH_scf": {
+      "kind": "interface",
+      "interface": "graphene_on_Ti3C2OH_scf/interface",
+      "mxene": "graphene_on_Ti3C2OH_scf/mxene",
+      "framework": "graphene_on_Ti3C2OH_scf/framework",
+      "area": 99.31041266124355,
+      "match": {
+        "angle_deg": 50.5,
+        "bottom_matrix": [
+          [
+            4,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ],
+        "top_matrix": [
+          [
+            3,
+            -2
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "n_bottom_cells": 12,
+        "n_top_cells": 19,
+        "a": 10.7086,
+        "b": 10.7086,
+        "gamma_deg": 120.0,
+        "area_A2": 99.31,
+        "n_atoms": 146,
+        "max_strain_top_pct": 0.416,
+        "max_strain_bottom_pct": 0.368,
+        "areal_strain_top_pct": -0.832,
+        "areal_strain_bottom_pct": 0.735
+      }
+    },
+    "graphene_on_Ti3C2F": {
+      "kind": "interface",
+      "interface": "graphene_on_Ti3C2F/interface",
+      "mxene": "graphene_on_Ti3C2F/mxene",
+      "framework": "graphene_on_Ti3C2F/framework",
+      "area": 99.01438317811349,
+      "match": {
+        "angle_deg": 51.0,
+        "bottom_matrix": [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "top_matrix": [
+          [
+            3,
+            -2
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        "n_bottom_cells": 12,
+        "n_top_cells": 19,
+        "a": 10.6926,
+        "b": 10.6926,
+        "gamma_deg": 60.0,
+        "area_A2": 99.014,
+        "n_atoms": 122,
+        "max_strain_top_pct": 0.564,
+        "max_strain_bottom_pct": 0.545,
+        "areal_strain_top_pct": -1.127,
+        "areal_strain_bottom_pct": 1.09
+      }
+    },
+    "graphene_on_Ti3C2F_scf": {
+      "kind": "interface",
+      "interface": "graphene_on_Ti3C2F_scf/interface",
+      "mxene": "graphene_on_Ti3C2F_scf/mxene",
+      "framework": "graphene_on_Ti3C2F_scf/framework",
+      "area": 99.01438317811349,
+      "match": {
+        "angle_deg": 51.0,
+        "bottom_matrix": [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "top_matrix": [
+          [
+            3,
+            -2
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        "n_bottom_cells": 12,
+        "n_top_cells": 19,
+        "a": 10.6926,
+        "b": 10.6926,
+        "gamma_deg": 60.0,
+        "area_A2": 99.014,
+        "n_atoms": 122,
+        "max_strain_top_pct": 0.564,
+        "max_strain_bottom_pct": 0.545,
+        "areal_strain_top_pct": -1.127,
+        "areal_strain_bottom_pct": 1.09
+      }
+    }
+  }
+}

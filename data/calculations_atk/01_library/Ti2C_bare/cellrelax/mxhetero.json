@@ -1,0 +1,31 @@
+{
+  "code": "atk",
+  "task": "cellrelax",
+  "dispersion": "D3BJ",
+  "dipole": true,
+  "kpts": [
+    14,
+    14,
+    1
+  ],
+  "charge": 0,
+  "n_atoms": 3,
+  "formula": "CTi2",
+  "info": {
+    "mxene": "Ti2C",
+    "mxene_a": 3.04,
+    "mxene_site": "fcc",
+    "mx_bare_sites": [
+      [
+        1.5199999999999998,
+        0.8775724091682311,
+        -1
+      ],
+      [
+        0.0,
+        0.0,
+        1
+      ]
+    ]
+  }
+}

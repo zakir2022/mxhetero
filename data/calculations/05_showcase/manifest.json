@@ -1,0 +1,738 @@
+{
+  "title": "showcase-COF366Co",
+  "jobs": [
+    {
+      "name": "prescan",
+      "code": "python",
+      "kind": "ml-prescan",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {}
+    },
+    {
+      "name": "gas/H2",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "H2",
+        "n_atoms": 2
+      }
+    },
+    {
+      "name": "gas/H2O",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "H2O",
+        "n_atoms": 3
+      }
+    },
+    {
+      "name": "gas/CO",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CO",
+        "n_atoms": 2
+      }
+    },
+    {
+      "name": "gas/CO2",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": false,
+      "post": [],
+      "metadata": {
+        "formula": "CO2",
+        "n_atoms": 3
+      }
+    },
+    {
+      "name": "COF366Co_free_own_cell/clean",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C60H36CoN8",
+        "n_atoms": 105
+      }
+    },
+    {
+      "name": "COF366Co_free_own_cell/H",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C60H37CoN8",
+        "n_atoms": 106
+      }
+    },
+    {
+      "name": "COF366Co_free_own_cell/COOH",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C61H37CoN8O2",
+        "n_atoms": 109
+      }
+    },
+    {
+      "name": "COF366Co_free_own_cell/CO",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C61H36CoN8O",
+        "n_atoms": 107
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2O/clean",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C232H36CoN8O172Ti258",
+        "n_atoms": 707
+      }
+    },
+    {
+      "name": "COF366Co_free_strained_as_Ti3C2O/clean",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C60H36CoN8",
+        "n_atoms": 105
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2O/H",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C232H37CoN8O172Ti258",
+        "n_atoms": 708
+      }
+    },
+    {
+      "name": "COF366Co_free_strained_as_Ti3C2O/H",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C60H37CoN8",
+        "n_atoms": 106
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2O/COOH",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C233H37CoN8O174Ti258",
+        "n_atoms": 711
+      }
+    },
+    {
+      "name": "COF366Co_free_strained_as_Ti3C2O/COOH",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C61H37CoN8O2",
+        "n_atoms": 109
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2O/CO",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C233H36CoN8O173Ti258",
+        "n_atoms": 709
+      }
+    },
+    {
+      "name": "COF366Co_free_strained_as_Ti3C2O/CO",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C61H36CoN8O",
+        "n_atoms": 107
+      }
+    },
+    {
+      "name": "Ti3C2O_alone_in_COFcell",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C172O172Ti258",
+        "n_atoms": 602
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2O_scf/interface",
+      "code": "vasp",
+      "kind": "scf",
+      "gamma_only": true,
+      "post": [
+        "# Bader charges (needs the Henkelman bader code and chgsum.pl)",
+        "if command -v bader >/dev/null; then chgsum.pl AECCAR0 AECCAR2 >/dev/null 2>&1 && bader CHGCAR -ref CHGCAR_sum > bader.log 2>&1 || true; fi"
+      ],
+      "metadata": {
+        "formula": "C232H36CoN8O172Ti258",
+        "n_atoms": 707
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2O_scf/mxene",
+      "code": "vasp",
+      "kind": "scf",
+      "gamma_only": true,
+      "post": [
+        "# Bader charges (needs the Henkelman bader code and chgsum.pl)",
+        "if command -v bader >/dev/null; then chgsum.pl AECCAR0 AECCAR2 >/dev/null 2>&1 && bader CHGCAR -ref CHGCAR_sum > bader.log 2>&1 || true; fi"
+      ],
+      "metadata": {
+        "formula": "C172O172Ti258",
+        "n_atoms": 602
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2O_scf/framework",
+      "code": "vasp",
+      "kind": "scf",
+      "gamma_only": true,
+      "post": [
+        "# Bader charges (needs the Henkelman bader code and chgsum.pl)",
+        "if command -v bader >/dev/null; then chgsum.pl AECCAR0 AECCAR2 >/dev/null 2>&1 && bader CHGCAR -ref CHGCAR_sum > bader.log 2>&1 || true; fi"
+      ],
+      "metadata": {
+        "formula": "C60H36CoN8",
+        "n_atoms": 105
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2OH/clean",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C232H208CoN8O172Ti258",
+        "n_atoms": 879
+      }
+    },
+    {
+      "name": "COF366Co_free_strained_as_Ti3C2OH/clean",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C60H36CoN8",
+        "n_atoms": 105
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2OH/H",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C232H209CoN8O172Ti258",
+        "n_atoms": 880
+      }
+    },
+    {
+      "name": "COF366Co_free_strained_as_Ti3C2OH/H",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C60H37CoN8",
+        "n_atoms": 106
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2OH/COOH",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C233H209CoN8O174Ti258",
+        "n_atoms": 883
+      }
+    },
+    {
+      "name": "COF366Co_free_strained_as_Ti3C2OH/COOH",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C61H37CoN8O2",
+        "n_atoms": 109
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2OH/CO",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C233H208CoN8O173Ti258",
+        "n_atoms": 881
+      }
+    },
+    {
+      "name": "COF366Co_free_strained_as_Ti3C2OH/CO",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C61H36CoN8O",
+        "n_atoms": 107
+      }
+    },
+    {
+      "name": "Ti3C2OH_alone_in_COFcell",
+      "code": "vasp",
+      "kind": "relax",
+      "gamma_only": true,
+      "post": [],
+      "metadata": {
+        "formula": "C172H172O172Ti258",
+        "n_atoms": 774
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2OH_scf/interface",
+      "code": "vasp",
+      "kind": "scf",
+      "gamma_only": true,
+      "post": [
+        "# Bader charges (needs the Henkelman bader code and chgsum.pl)",
+        "if command -v bader >/dev/null; then chgsum.pl AECCAR0 AECCAR2 >/dev/null 2>&1 && bader CHGCAR -ref CHGCAR_sum > bader.log 2>&1 || true; fi"
+      ],
+      "metadata": {
+        "formula": "C232H208CoN8O172Ti258",
+        "n_atoms": 879
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2OH_scf/mxene",
+      "code": "vasp",
+      "kind": "scf",
+      "gamma_only": true,
+      "post": [
+        "# Bader charges (needs the Henkelman bader code and chgsum.pl)",
+        "if command -v bader >/dev/null; then chgsum.pl AECCAR0 AECCAR2 >/dev/null 2>&1 && bader CHGCAR -ref CHGCAR_sum > bader.log 2>&1 || true; fi"
+      ],
+      "metadata": {
+        "formula": "C172H172O172Ti258",
+        "n_atoms": 774
+      }
+    },
+    {
+      "name": "COF366Co_on_Ti3C2OH_scf/framework",
+      "code": "vasp",
+      "kind": "scf",
+      "gamma_only": true,
+      "post": [
+        "# Bader charges (needs the Henkelman bader code and chgsum.pl)",
+        "if command -v bader >/dev/null; then chgsum.pl AECCAR0 AECCAR2 >/dev/null 2>&1 && bader CHGCAR -ref CHGCAR_sum > bader.log 2>&1 || true; fi"
+      ],
+      "metadata": {
+        "formula": "C60H36CoN8",
+        "n_atoms": 105
+      }
+    }
+  ],
+  "groups": {
+    "dE_*H_own_cell": {
+      "kind": "dG",
+      "clean": "COF366Co_free_own_cell/clean",
+      "ads": "COF366Co_free_own_cell/H",
+      "refs": {
+        "gas/H2": 0.5
+      },
+      "correction": 0.0
+    },
+    "dE_*COOH_own_cell": {
+      "kind": "dG",
+      "clean": "COF366Co_free_own_cell/clean",
+      "ads": "COF366Co_free_own_cell/COOH",
+      "refs": {
+        "gas/CO2": 1.0,
+        "gas/H2": 0.5
+      },
+      "correction": 0.0
+    },
+    "dE_*CO_own_cell": {
+      "kind": "dG",
+      "clean": "COF366Co_free_own_cell/clean",
+      "ads": "COF366Co_free_own_cell/CO",
+      "refs": {
+        "gas/CO2": 1.0,
+        "gas/H2": 1.0,
+        "gas/H2O": -1.0
+      },
+      "correction": 0.0
+    },
+    "binding_Ti3C2O": {
+      "kind": "interface",
+      "interface": "COF366Co_on_Ti3C2O/clean",
+      "mxene": "Ti3C2O_alone_in_COFcell",
+      "framework": "COF366Co_free_strained_as_Ti3C2O/clean",
+      "area": 681.8389830617174,
+      "match": {
+        "angle_deg": 3.0,
+        "bottom_matrix": [
+          [
+            9,
+            1
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "top_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "n_bottom_cells": 86,
+        "n_top_cells": 1,
+        "a": 25.8802,
+        "b": 26.3479,
+        "gamma_deg": 90.693,
+        "area_A2": 681.839,
+        "n_atoms": 707,
+        "max_strain_top_pct": 2.172,
+        "max_strain_bottom_pct": 0.271,
+        "areal_strain_top_pct": 2.112,
+        "areal_strain_bottom_pct": -0.283
+      }
+    },
+    "dE_*H_Ti3C2O_sup": {
+      "kind": "dG",
+      "clean": "COF366Co_on_Ti3C2O/clean",
+      "ads": "COF366Co_on_Ti3C2O/H",
+      "refs": {
+        "gas/H2": 0.5
+      },
+      "correction": 0.0
+    },
+    "dE_*H_Ti3C2O_free": {
+      "kind": "dG",
+      "clean": "COF366Co_free_strained_as_Ti3C2O/clean",
+      "ads": "COF366Co_free_strained_as_Ti3C2O/H",
+      "refs": {
+        "gas/H2": 0.5
+      },
+      "correction": 0.0
+    },
+    "shift_*H_Ti3C2O": {
+      "kind": "shift",
+      "free": "dE_*H_Ti3C2O_free",
+      "supported": "dE_*H_Ti3C2O_sup"
+    },
+    "dE_*COOH_Ti3C2O_sup": {
+      "kind": "dG",
+      "clean": "COF366Co_on_Ti3C2O/clean",
+      "ads": "COF366Co_on_Ti3C2O/COOH",
+      "refs": {
+        "gas/CO2": 1.0,
+        "gas/H2": 0.5
+      },
+      "correction": 0.0
+    },
+    "dE_*COOH_Ti3C2O_free": {
+      "kind": "dG",
+      "clean": "COF366Co_free_strained_as_Ti3C2O/clean",
+      "ads": "COF366Co_free_strained_as_Ti3C2O/COOH",
+      "refs": {
+        "gas/CO2": 1.0,
+        "gas/H2": 0.5
+      },
+      "correction": 0.0
+    },
+    "shift_*COOH_Ti3C2O": {
+      "kind": "shift",
+      "free": "dE_*COOH_Ti3C2O_free",
+      "supported": "dE_*COOH_Ti3C2O_sup"
+    },
+    "dE_*CO_Ti3C2O_sup": {
+      "kind": "dG",
+      "clean": "COF366Co_on_Ti3C2O/clean",
+      "ads": "COF366Co_on_Ti3C2O/CO",
+      "refs": {
+        "gas/CO2": 1.0,
+        "gas/H2": 1.0,
+        "gas/H2O": -1.0
+      },
+      "correction": 0.0
+    },
+    "dE_*CO_Ti3C2O_free": {
+      "kind": "dG",
+      "clean": "COF366Co_free_strained_as_Ti3C2O/clean",
+      "ads": "COF366Co_free_strained_as_Ti3C2O/CO",
+      "refs": {
+        "gas/CO2": 1.0,
+        "gas/H2": 1.0,
+        "gas/H2O": -1.0
+      },
+      "correction": 0.0
+    },
+    "shift_*CO_Ti3C2O": {
+      "kind": "shift",
+      "free": "dE_*CO_Ti3C2O_free",
+      "supported": "dE_*CO_Ti3C2O_sup"
+    },
+    "charge_Ti3C2O": {
+      "kind": "interface",
+      "interface": "COF366Co_on_Ti3C2O_scf/interface",
+      "mxene": "COF366Co_on_Ti3C2O_scf/mxene",
+      "framework": "COF366Co_on_Ti3C2O_scf/framework",
+      "area": 681.8389830617174,
+      "match": {
+        "angle_deg": 3.0,
+        "bottom_matrix": [
+          [
+            9,
+            1
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "top_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "n_bottom_cells": 86,
+        "n_top_cells": 1,
+        "a": 25.8802,
+        "b": 26.3479,
+        "gamma_deg": 90.693,
+        "area_A2": 681.839,
+        "n_atoms": 707,
+        "max_strain_top_pct": 2.172,
+        "max_strain_bottom_pct": 0.271,
+        "areal_strain_top_pct": 2.112,
+        "areal_strain_bottom_pct": -0.283
+      }
+    },
+    "binding_Ti3C2OH": {
+      "kind": "interface",
+      "interface": "COF366Co_on_Ti3C2OH/clean",
+      "mxene": "Ti3C2OH_alone_in_COFcell",
+      "framework": "COF366Co_free_strained_as_Ti3C2OH/clean",
+      "area": 702.0854394798062,
+      "match": {
+        "angle_deg": 27.0,
+        "bottom_matrix": [
+          [
+            1,
+            9
+          ],
+          [
+            -10,
+            -4
+          ]
+        ],
+        "top_matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "n_bottom_cells": 86,
+        "n_top_cells": 1,
+        "a": 26.2612,
+        "b": 26.7367,
+        "gamma_deg": 89.306,
+        "area_A2": 702.085,
+        "n_atoms": 879,
+        "max_strain_top_pct": 3.723,
+        "max_strain_bottom_pct": 0.441,
+        "areal_strain_top_pct": 5.144,
+        "areal_strain_bottom_pct": -0.629
+      }
+    },
+    "dE_*H_Ti3C2OH_sup": {
+      "kind": "dG",
+      "clean": "COF366Co_on_Ti3C2OH/clean",
+      "ads": "COF366Co_on_Ti3C2OH/H",
+      "refs": {
+        "gas/H2": 0.5
+      },
+      "correction": 0.0
+    },
+    "dE_*H_Ti3C2OH_free": {
+      "kind": "dG",
+      "clean": "COF366Co_free_strained_as_Ti3C2OH/clean",
+      "ads": "COF366Co_free_strained_as_Ti3C2OH/H",
+      "refs": {
+        "gas/H2": 0.5
+      },
+      "correction": 0.0
+    },
+    "shift_*H_Ti3C2OH": {
+      "kind": "shift",
+      "free": "dE_*H_Ti3C2OH_free",
+      "supported": "dE_*H_Ti3C2OH_sup"
+    },
+    "dE_*COOH_Ti3C2OH_sup": {
+      "kind": "dG",
+      "clean": "COF366Co_on_Ti3C2OH/clean",
+      "ads": "COF366Co_on_Ti3C2OH/COOH",
+      "refs": {
+        "gas/CO2": 1.0,
+        "gas/H2": 0.5
+      },
+      "correction": 0.0
+    },
+    "dE_*COOH_Ti3C2OH_free": {
+      "kind": "dG",
+      "clean": "COF366Co_free_strained_as_Ti3C2OH/clean",
+      "ads": "COF366Co_free_strained_as_Ti3C2OH/COOH",
+      "refs": {
+        "gas/CO2": 1.0,
+        "gas/H2": 0.5
+      },
+      "correction": 0.0
+    },
+    "shift_*COOH_Ti3C2OH": {
+      "kind": "shift",
+      "free": "dE_*COOH_Ti3C2OH_free",
+      "supported": "dE_*COOH_Ti3C2OH_sup"
+    },
+    "dE_*CO_Ti3C2OH_sup": {
+      "kind": "dG",
+      "clean": "COF366Co_on_Ti3C2OH/clean",
+      "ads": "COF366Co_on_Ti3C2OH/CO",
+      "refs": {
+        "gas/CO2": 1.0,
+        "gas/H2": 1.0,
+        "gas/H2O": -1.0
+      },
+      "correction": 0.0
+    },
+    "dE_*CO_Ti3C2OH_free": {
+      "kind": "dG",
+      "clean": "COF366Co_free_strained_as_Ti3C2OH/clean",
+      "ads": "COF366Co_free_strained_as_Ti3C2OH/CO",
+      "refs": {
+        "gas/CO2": 1.0,
+        "gas/H2": 1.0,
+        "gas/H2O": -1.0
+      },
+      "correction": 0.0
+    },
+    "shift_*CO_Ti3C2OH": {
+      "kind": "shift",
+      "free": "dE_*CO_Ti3C2OH_free",
+      "supported": "dE_*CO_Ti3C2OH_sup"
+    },
+    "charge_Ti3C2OH": {
+      "kind": "interface",
+      "interface": "COF366Co_on_Ti3C2OH_scf/interface",
+      "mxene": "COF366Co_on_Ti3C2OH_scf/mxene",
+      "framework": "COF366Co_on_Ti3C2OH_scf/framework",
+      "area": 702.0854394798062,
+      "match": {
+        "angle_deg": 27.0,
+        "bottom_matrix": [
+          [
+            1,
+            9
+          ],
+          [
+            -10,
+            -4
+          ]
+        ],
+        "top_matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "n_bottom_cells": 86,
+        "n_top_cells": 1,
+        "a": 26.2612,
+        "b": 26.7367,
+        "gamma_deg": 89.306,
+        "area_A2": 702.085,
+        "n_atoms": 879,
+        "max_strain_top_pct": 3.723,
+        "max_strain_bottom_pct": 0.441,
+        "areal_strain_top_pct": 5.144,
+        "areal_strain_bottom_pct": -0.629
+      }
+    },
+    "_states": {
+      "kind": "info",
+      "states": [
+        "*",
+        "*H",
+        "*COOH",
+        "*CO"
+      ]
+    }
+  }
+}

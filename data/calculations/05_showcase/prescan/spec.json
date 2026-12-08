@@ -1,0 +1,98 @@
+{
+  "metal": "Co",
+  "supports": {
+    "Ti3C2O": {
+      "mxene": "Ti3C2",
+      "termination": "O",
+      "match": {
+        "angle_deg": 3.0,
+        "bottom_matrix": [
+          [
+            9,
+            1
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "top_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "n_bottom_cells": 86,
+        "n_top_cells": 1,
+        "a": 25.8802,
+        "b": 26.3479,
+        "gamma_deg": 90.693,
+        "area_A2": 681.839,
+        "n_atoms": 707,
+        "max_strain_top_pct": 2.172,
+        "max_strain_bottom_pct": 0.271,
+        "areal_strain_top_pct": 2.112,
+        "areal_strain_bottom_pct": -0.283
+      }
+    },
+    "Ti3C2OH": {
+      "mxene": "Ti3C2",
+      "termination": "OH",
+      "match": {
+        "angle_deg": 27.0,
+        "bottom_matrix": [
+          [
+            1,
+            9
+          ],
+          [
+            -10,
+            -4
+          ]
+        ],
+        "top_matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "n_bottom_cells": 86,
+        "n_top_cells": 1,
+        "a": 26.2612,
+        "b": 26.7367,
+        "gamma_deg": 89.306,
+        "area_A2": 702.085,
+        "n_atoms": 879,
+        "max_strain_top_pct": 3.723,
+        "max_strain_bottom_pct": 0.441,
+        "areal_strain_top_pct": 5.144,
+        "areal_strain_bottom_pct": -0.629
+      }
+    }
+  },
+  "support_list": [
+    [
+      "Ti3C2",
+      "O"
+    ],
+    [
+      "Ti3C2",
+      "OH"
+    ]
+  ],
+  "reactions": [
+    "HER",
+    "CO2RR_CO"
+  ],
+  "max_strain": 0.04,
+  "code": "vasp",
+  "device": "cuda"
+}

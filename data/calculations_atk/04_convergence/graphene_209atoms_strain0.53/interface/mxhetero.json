@@ -1,0 +1,59 @@
+{
+  "code": "atk",
+  "task": "scf",
+  "dispersion": "D3BJ",
+  "dipole": true,
+  "kpts": [
+    2,
+    2,
+    1
+  ],
+  "charge": 0,
+  "n_atoms": 209,
+  "formula": "C104O42Ti63",
+  "info": {
+    "mxene": "Ti3C2",
+    "mxene_a": 3.03,
+    "mxene_site": "fcc",
+    "mx_bare_sites": [],
+    "match": {
+      "angle_deg": 41.5,
+      "bottom_matrix": [
+        [
+          5,
+          4
+        ],
+        [
+          -4,
+          1
+        ]
+      ],
+      "top_matrix": [
+        [
+          6,
+          1
+        ],
+        [
+          -1,
+          5
+        ]
+      ],
+      "n_bottom_cells": 21,
+      "n_top_cells": 31,
+      "a": 13.8084,
+      "b": 13.8084,
+      "gamma_deg": 120.0,
+      "area_A2": 165.126,
+      "n_atoms": 209,
+      "max_strain_top_pct": 0.531,
+      "max_strain_bottom_pct": 0.552,
+      "areal_strain_top_pct": 1.061,
+      "areal_strain_bottom_pct": -1.104
+    },
+    "interlayer_distance": 3.2,
+    "registry_shift": [
+      0.0,
+      0.0
+    ]
+  }
+}

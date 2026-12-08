@@ -1,0 +1,59 @@
+{
+  "code": "vasp",
+  "task": "relax",
+  "dispersion": "D3BJ",
+  "dipole": true,
+  "kpts": [
+    4,
+    4,
+    1
+  ],
+  "charge": 0,
+  "n_atoms": 81,
+  "formula": "C26H14N6O14Ti21",
+  "info": {
+    "mxene": "Ti3C2",
+    "mxene_a": 3.08,
+    "mxene_site": "fcc",
+    "mx_bare_sites": [],
+    "match": {
+      "angle_deg": 9.5,
+      "bottom_matrix": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "top_matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "n_bottom_cells": 7,
+      "n_top_cells": 1,
+      "a": 8.1805,
+      "b": 8.1805,
+      "gamma_deg": 60.0,
+      "area_A2": 57.956,
+      "n_atoms": 81,
+      "max_strain_top_pct": 1.778,
+      "max_strain_bottom_pct": 0.389,
+      "areal_strain_top_pct": -3.556,
+      "areal_strain_bottom_pct": 0.778
+    },
+    "interlayer_distance": 3.2,
+    "registry_shift": [
+      0.0,
+      0.0
+    ]
+  }
+}
