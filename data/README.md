@@ -38,7 +38,7 @@ To rerun: copy a bundle to your cluster, edit `server.toml`, run `./configure.sh
 ## QuantumATK inputs (`calculations_atk/`)
 
 The same five bundles for QuantumATK, written by
-`mxhetero bundle all --code atk -o data/calculations_atk` with reticore 0.3.1:
+`mxhetero bundle all --code atk -o data/calculations_atk` with reticore 0.4.0:
 LCAO PBE, PseudoDojo Medium basis, D3(BJ), spin-polarised, with Neumann
 boundary conditions at both vacuum ends in place of the dipole correction.
 

@@ -13,12 +13,12 @@ pip install "mxhetero[mace]"         # + MACE-MP for registry scans
 pip install "mxhetero[plot]"         # + matplotlib for figures
 ```
 
-Until the first public release, install from the repository:
+To work on the code, install from the repository:
 
 ```bash
 git clone https://github.com/zakir2022/mxhetero
 cd mxhetero
-pip install -e ".[dev]"
+pip install -e ".[dev,reticore]"
 ```
 
 ## conda

@@ -41,9 +41,11 @@ write_interface_set(h, "dft/COF366Co_Ti3C2Tx", code="vasp", task="relax")
 ## Install
 
 ```bash
-pip install -e ".[dev]"            # from a clone; Python >= 3.11
-pip install -e ".[reticore,mace]"  # metal sites (reticore) and MACE-MP scans
+pip install mxhetero                    # Python >= 3.11
+pip install "mxhetero[reticore,mace]"   # + metal sites (reticore) and MACE-MP scans
 ```
+
+From a clone: `pip install -e ".[dev,reticore]"`.
 
 ## Documentation
 

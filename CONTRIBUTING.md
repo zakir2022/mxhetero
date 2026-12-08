@@ -17,14 +17,13 @@ Please open an [issue](https://github.com/zakir2022/mxhetero/issues) and include
 ```bash
 git clone https://github.com/zakir2022/mxhetero.git
 cd mxhetero
-pip install ci/wheels/reticore-*.whl   # shared core, until it is on PyPI
-pip install -e ".[dev]"
+pip install -e ".[dev,reticore]"
 ```
 
 ## Before opening a pull request
 
 ```bash
-ruff check src tests examples
+ruff check src tests examples scripts
 pytest -q
 python docs/tutorials/run_all.py   # the tutorial notebooks
 ```

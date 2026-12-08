@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "mxhetero"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Framework-on-MXene heterostructures: terminations, lattice matching, registry scans and DFT-ready inputs"
 readme = "README.md"
 license = "MIT"
@@ -12,6 +12,9 @@ requires-python = ">=3.11"
 authors = [{ name = "Zakir Ullah" }]
 keywords = ["MXene", "COF", "2D MOF", "heterostructure", "interface", "DFT", "electrocatalysis", "ASE"]
 classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
@@ -26,8 +29,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-reticore = ["reticore>=0.2.0"]
-atk = ["reticore>=0.3.1"]
+reticore = ["reticore>=0.4.0"]
+atk = ["reticore>=0.4.0"]
 mace = ["mace-torch"]
 plot = ["matplotlib>=3.7"]
 docs = ["sphinx>=7", "myst-nb>=1.0", "furo", "matplotlib>=3.7"]
@@ -38,7 +41,18 @@ mxhetero = "mxhetero.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/zakir2022/mxhetero"
+Documentation = "https://github.com/zakir2022/mxhetero/tree/main/docs"
+Source = "https://github.com/zakir2022/mxhetero"
 Issues = "https://github.com/zakir2022/mxhetero/issues"
+Changelog = "https://github.com/zakir2022/mxhetero/blob/main/docs/changelog.md"
+
+[tool.hatch.version]
+path = "src/mxhetero/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+# Keep the source package small: the calculation bundles in data/, the docs and
+# the notebooks stay in the repository (and the Zenodo archive), not on PyPI.
+include = ["/src/mxhetero", "/tests", "/README.md", "/LICENSE", "/CITATION.cff", "/pyproject.toml"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/mxhetero"]

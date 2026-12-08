@@ -16,9 +16,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - run: pip install ci/wheels/reticore-*.whl
-      - run: pip install -e ".[dev]"
-      - run: ruff check src tests examples
+      - run: pip install -e ".[dev,reticore]"
+      - run: ruff check src tests examples scripts
       - run: pytest -q
       - name: Run the tutorial notebooks
         run: python docs/tutorials/run_all.py

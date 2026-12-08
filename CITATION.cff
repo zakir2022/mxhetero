@@ -9,7 +9,7 @@ abstract: >-
   committee disagreement flags, VASP, Quantum ESPRESSO, CP2K and QuantumATK inputs
   with dispersion and dipole corrections, analysis and server job bundles.
 version: 0.1.0
-date-released: "2026-12-03"
+date-released: "2026-12-08"
 license: MIT
 repository-code: "https://github.com/zakir2022/mxhetero"
 keywords:
