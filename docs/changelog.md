@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- DOI badge and citation (Zenodo, 10.5281/zenodo.24994158) in the README and `CITATION.cff`.
+
 ## [0.1.0] - 2026-12-08
 
 First public release.

@@ -1,5 +1,8 @@
 # MXHetero
 
+[![PyPI](https://img.shields.io/pypi/v/mxhetero.svg)](https://pypi.org/project/mxhetero/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24994158.svg)](https://doi.org/10.5281/zenodo.24994158)
+
 Framework-on-MXene heterostructures for DFT: MXene slabs with mixed
 terminations, coincidence-lattice matching with a stiffness-weighted strain
 split, registry scans with ML potentials, and VASP / Quantum ESPRESSO / CP2K
@@ -71,7 +74,24 @@ mxhetero collect bundles/05_showcase
 
 ## Citing
 
-See `CITATION.cff`.
+If you use MXHetero in your research, please cite the software archive on Zenodo:
+
+> Zakir Ullah. *MXHetero: framework-on-MXene heterostructures for DFT* (version 0.1.0).
+> Zenodo, 2026. https://doi.org/10.5281/zenodo.24994158
+
+```bibtex
+@software{ullah_mxhetero_2026,
+  author    = {Ullah, Zakir},
+  title     = {MXHetero: framework-on-MXene heterostructures for DFT},
+  version   = {0.1.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24994158},
+  url       = {https://doi.org/10.5281/zenodo.24994158}
+}
+```
+
+The citation metadata is also in `CITATION.cff` (GitHub's "Cite this repository" button).
 
 ## Contributing and support
 

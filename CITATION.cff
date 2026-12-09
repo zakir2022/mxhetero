@@ -10,6 +10,7 @@ abstract: >-
   with dispersion and dipole corrections, analysis and server job bundles.
 version: 0.1.0
 date-released: "2026-12-08"
+doi: 10.5281/zenodo.24994158
 license: MIT
 repository-code: "https://github.com/zakir2022/mxhetero"
 keywords:
